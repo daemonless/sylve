@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-10T12:16:16Z",
+  "generated": "2026-12-24T15:38:41Z",
   "image": "sylve",
   "tags": {
     "latest-aarch64": {
       "app_version": "0.3.1",
       "arch": "aarch64",
-      "generated": "2026-12-10T12:13:44Z",
+      "generated": "2026-12-24T15:36:40Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -343,7 +343,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -378,7 +378,7 @@
               "GPLv2"
             ],
             "name": "dnsmasq",
-            "version": "2.93_1,1"
+            "version": "2.93_2,1"
           },
           {
             "licenses": [
@@ -662,7 +662,7 @@
               "LIBTPMS"
             ],
             "name": "libtpms",
-            "version": "0.10.2"
+            "version": "0.10.3"
           },
           {
             "licenses": [
@@ -1881,9 +1881,9 @@
       }
     },
     "nightly-aarch64": {
-      "app_version": "0.3.1-tip.20261209.5fb4911",
+      "app_version": "0.3.1-tip.20261224.b261865",
       "arch": "aarch64",
-      "generated": "2026-12-10T12:13:48Z",
+      "generated": "2026-12-24T15:36:46Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2221,7 +2221,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -2256,7 +2256,7 @@
               "GPLv2"
             ],
             "name": "dnsmasq",
-            "version": "2.93_1,1"
+            "version": "2.93_2,1"
           },
           {
             "licenses": [
@@ -2540,7 +2540,7 @@
               "LIBTPMS"
             ],
             "name": "libtpms",
-            "version": "0.10.2"
+            "version": "0.10.3"
           },
           {
             "licenses": [
@@ -2961,19 +2961,19 @@
         ],
         "go": [
           {
-            "name": "github.com/RoaringBitmap/roaring",
+            "name": "github.com/RoaringBitmap/roaring/v2",
             "purl": "",
-            "version": "v1.2.3"
+            "version": "v2.16.0"
           },
           {
             "name": "github.com/alchemillahq/gzfs",
             "purl": "",
-            "version": "v0.0.0-20261025152323-c0bf3add0a07"
+            "version": "v0.0.0-20261124095215-5cfa2959e5fe"
           },
           {
             "name": "github.com/alchemillahq/sylve",
             "purl": "",
-            "version": "v0.0.0-20261209124539-5fb4911baaf3"
+            "version": "v0.0.0-20261224133434-b261865ac239"
           },
           {
             "name": "github.com/alecthomas/atomic",
@@ -2983,17 +2983,17 @@
           {
             "name": "github.com/anacrolix/btree",
             "purl": "",
-            "version": "v0.0.0-20251201064447-d86c3fa41bd8"
+            "version": "v0.1.1"
           },
           {
             "name": "github.com/anacrolix/chansync",
             "purl": "",
-            "version": "v0.7.0"
+            "version": "v0.8.0"
           },
           {
             "name": "github.com/anacrolix/dht/v2",
             "purl": "",
-            "version": "v2.23.0"
+            "version": "v2.23.1-0.20260525063928-ec3a9bd99456"
           },
           {
             "name": "github.com/anacrolix/envpprof",
@@ -3003,7 +3003,17 @@
           {
             "name": "github.com/anacrolix/generics",
             "purl": "",
-            "version": "v0.1.1-0.20251125230353-15d98d46693b"
+            "version": "v0.2.0"
+          },
+          {
+            "name": "github.com/anacrolix/go-libutp",
+            "purl": "",
+            "version": "v1.5.2-0.20260908013213-836dd42cdde6"
+          },
+          {
+            "name": "github.com/anacrolix/go-utp",
+            "purl": "",
+            "version": "v0.0.0-20260908033909-9f1664acf866"
           },
           {
             "name": "github.com/anacrolix/log",
@@ -3023,7 +3033,12 @@
           {
             "name": "github.com/anacrolix/missinggo/v2",
             "purl": "",
-            "version": "v2.10.0"
+            "version": "v2.11.0"
+          },
+          {
+            "name": "github.com/anacrolix/mmsg",
+            "purl": "",
+            "version": "v1.1.1"
           },
           {
             "name": "github.com/anacrolix/multiless",
@@ -3043,17 +3058,12 @@
           {
             "name": "github.com/anacrolix/torrent",
             "purl": "",
-            "version": "v1.61.0"
+            "version": "v1.62.0"
           },
           {
             "name": "github.com/anacrolix/upnp",
             "purl": "",
             "version": "v0.1.4"
-          },
-          {
-            "name": "github.com/anacrolix/utp",
-            "purl": "",
-            "version": "v0.1.0"
           },
           {
             "name": "github.com/armon/go-metrics",
@@ -3094,6 +3104,11 @@
             "name": "github.com/beorn7/perks",
             "purl": "",
             "version": "v1.0.1"
+          },
+          {
+            "name": "github.com/bits-and-blooms/bitset",
+            "purl": "",
+            "version": "v1.24.4"
           },
           {
             "name": "github.com/boltdb/bolt",
@@ -3169,6 +3184,11 @@
             "name": "github.com/clipperhouse/uax29/v2",
             "purl": "",
             "version": "v2.5.0"
+          },
+          {
+            "name": "github.com/coder/websocket",
+            "purl": "",
+            "version": "v1.8.15"
           },
           {
             "name": "github.com/coreos/go-oidc/v3",
@@ -3248,12 +3268,12 @@
           {
             "name": "github.com/go-jose/go-jose/v4",
             "purl": "",
-            "version": "v4.1.4"
+            "version": "v4.1.6"
           },
           {
             "name": "github.com/go-logr/logr",
             "purl": "",
-            "version": "v1.4.3"
+            "version": "v1.4.4"
           },
           {
             "name": "github.com/go-logr/stdr",
@@ -3403,7 +3423,7 @@
           {
             "name": "github.com/klauspost/compress",
             "purl": "",
-            "version": "v1.18.0"
+            "version": "v1.20.2"
           },
           {
             "name": "github.com/klauspost/cpuid/v2",
@@ -3461,9 +3481,14 @@
             "version": "v1.2.0"
           },
           {
-            "name": "github.com/msteinert/pam",
+            "name": "github.com/mschoch/smat",
             "purl": "",
-            "version": "v1.2.0"
+            "version": "v0.2.0"
+          },
+          {
+            "name": "github.com/msteinert/pam/v2",
+            "purl": "",
+            "version": "v2.1.0"
           },
           {
             "name": "github.com/muesli/ansi",
@@ -3513,7 +3538,7 @@
           {
             "name": "github.com/pion/dtls/v3",
             "purl": "",
-            "version": "v3.1.10"
+            "version": "v3.1.14"
           },
           {
             "name": "github.com/pion/ice/v4",
@@ -3728,17 +3753,22 @@
           {
             "name": "go.opentelemetry.io/otel",
             "purl": "",
-            "version": "v1.38.0"
+            "version": "v1.47.0"
+          },
+          {
+            "name": "go.opentelemetry.io/otel/log",
+            "purl": "",
+            "version": "v1.47.0"
           },
           {
             "name": "go.opentelemetry.io/otel/metric",
             "purl": "",
-            "version": "v1.38.0"
+            "version": "v1.47.0"
           },
           {
             "name": "go.opentelemetry.io/otel/trace",
             "purl": "",
-            "version": "v1.38.0"
+            "version": "v1.47.0"
           },
           {
             "name": "go.yaml.in/yaml/v2",
@@ -3748,7 +3778,7 @@
           {
             "name": "golang.org/x/crypto",
             "purl": "",
-            "version": "v0.53.0"
+            "version": "v0.57.0"
           },
           {
             "name": "golang.org/x/exp",
@@ -3758,12 +3788,12 @@
           {
             "name": "golang.org/x/mod",
             "purl": "",
-            "version": "v0.36.0"
+            "version": "v0.41.0"
           },
           {
             "name": "golang.org/x/net",
             "purl": "",
-            "version": "v0.55.0"
+            "version": "v0.60.0"
           },
           {
             "name": "golang.org/x/oauth2",
@@ -3773,17 +3803,17 @@
           {
             "name": "golang.org/x/sync",
             "purl": "",
-            "version": "v0.21.0"
+            "version": "v0.23.0"
           },
           {
             "name": "golang.org/x/sys",
             "purl": "",
-            "version": "v0.46.0"
+            "version": "v0.48.0"
           },
           {
             "name": "golang.org/x/text",
             "purl": "",
-            "version": "v0.38.0"
+            "version": "v0.42.0"
           },
           {
             "name": "golang.org/x/time",
@@ -3798,7 +3828,7 @@
           {
             "name": "google.golang.org/protobuf",
             "purl": "",
-            "version": "v1.36.11"
+            "version": "v1.36.12"
           },
           {
             "name": "gopkg.in/yaml.v3",
@@ -3993,14 +4023,14 @@
       "summary": {
         "dotnet": 0,
         "freebsd": 151,
-        "go": 174,
+        "go": 180,
         "java": 0,
         "node": 0,
         "php": 0,
         "python": 30,
         "ruby": 0,
         "rust": 0,
-        "total": 355
+        "total": 361
       }
     }
   }
