@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-24T15:38:41Z",
+  "generated": "2026-12-24T16:01:07Z",
   "image": "sylve",
   "tags": {
     "latest-aarch64": {
       "app_version": "0.3.1",
       "arch": "aarch64",
-      "generated": "2026-12-24T15:36:40Z",
+      "generated": "2026-12-24T15:58:53Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1883,7 +1883,7 @@
     "nightly-aarch64": {
       "app_version": "0.3.1-tip.20261224.b261865",
       "arch": "aarch64",
-      "generated": "2026-12-24T15:36:46Z",
+      "generated": "2026-12-24T15:58:58Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
