@@ -3,7 +3,7 @@ name: sylve
 x-daemonless:
   title: "Sylve"
   icon: ":simple-freebsd:"
-  category: "Infrastructure"
+  category: "DevOps"
   description: "Modern, open-source management platform for FreeBSD managing Virtual Machines (Bhyve), Jails, and ZFS storage."
   upstream_url: "https://github.com/AlchemillaHQ/Sylve"
   web_url: "https://sylve.io"
